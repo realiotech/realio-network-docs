@@ -55,5 +55,8 @@
     "react-dev-utils": {
       "loader-utils": "^3.2.1"
     }
+  },
+  "resolutions": {
+    "**/@docusaurus/core/tinypool": "2.1.2"
   }
 }
